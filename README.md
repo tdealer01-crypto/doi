@@ -93,6 +93,11 @@ The published public archival package is **DSG Spacetime 1.2.0 — Production Ev
 
 Versioning identifies sanitized publication/citation packages. It does not publish or relicense the private production runtime. Earlier version archives remain immutable.
 
+## CMR architecture research notes
+
+- [Architecture baseline — 7 December 2026](docs/CMR_GPU_IMAGE_DYNAMIC_INFRASTRUCTURE_20261207.md)
+- [Architecture progress — 9 December 2026 (R22.1)](docs/CMR_ARCHITECTURE_PROGRESS_20261209.md): goal-first materialization, tool lifecycle, continuous logical memory, reviewed incremental upgrades, and dated CI evidence. This is a public-safe research note, not a new DOI or production release.
+
 ## DOI
 
 **Historical status: VERIFIED — Zenodo publication for v1.1.0 completed.**
