@@ -95,6 +95,8 @@ Versioning identifies sanitized publication/citation packages. It does not publi
 
 ## CMR architecture research notes
 
+**v1.3.0 archival candidate — ZENODO_PENDING.** Publication metadata now describes the December 9 research update. No new version DOI is asserted until registrar and archive verification. The v1.2.0 DOI below remains an exact historical archive citation.
+
 - [Architecture baseline — 7 December 2026](docs/CMR_GPU_IMAGE_DYNAMIC_INFRASTRUCTURE_20261207.md)
 - [Architecture progress — 9 December 2026 (R22.1)](docs/CMR_ARCHITECTURE_PROGRESS_20261209.md): goal-first materialization, tool lifecycle, continuous logical memory, reviewed incremental upgrades, and dated CI evidence. This is a public-safe research note, not a new DOI or production release.
 

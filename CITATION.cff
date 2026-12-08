@@ -1,10 +1,8 @@
 cff-version: 1.2.0
-message: "If you use DSG Spacetime in research, evaluation, or engineering work, please cite the archived v1.2.0 release."
+message: "Cite the exact archived version. Version 1.3.0 is a documentation candidate pending GitHub release and Zenodo verification; cite the historical v1.2.0 archive for its own evidence."
 title: "DSG Spacetime"
 type: software
-version: "1.2.0"
-doi: "10.5281/zenodo.23796173"
-date-released: "2026-10-30"
+version: "1.3.0"
 license: "CC-BY-NC-ND-4.0"
 abstract: >-
   DSG Spacetime is a customer-hosted governed AI-agent system that separates
@@ -12,7 +10,9 @@ abstract: >-
   AI planning, Automation Spacetime, Core Spin stateful continuation,
   Governance Spacetime exact-action authorization, node-to-node capabilities,
   governed execution, and verifiable evidence/proof while allowing existing
-  customer systems to remain in their own infrastructure.
+  customer systems to remain in their own infrastructure. Version 1.3.0 adds
+  the CMR architecture research progress record of 9 December 2026, including
+  scoped CI evidence and explicit limits on live recovery and activation.
 authors:
   - given-names: "Thanawat"
     family-names: "Suparongsuwan"

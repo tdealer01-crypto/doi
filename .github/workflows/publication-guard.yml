@@ -93,7 +93,7 @@ jobs:
           grep -q '"title": "DSG Spacetime"' .zenodo.json
           grep -q '"upload_type": "software"' .zenodo.json
           grep -q '"name": "Suparongsuwan, Thanawat"' .zenodo.json
-          grep -q '"version": "1.2.0"' .zenodo.json
+          grep -q '"version": "1.3.0"' .zenodo.json
           grep -q '"license": "cc-by-nc-nd-4.0"' .zenodo.json
           grep -q '"AI orchestration"' .zenodo.json
 
@@ -104,7 +104,7 @@ jobs:
           grep -q 'title: "DSG Spacetime"' CITATION.cff
           grep -q 'given-names: "Thanawat"' CITATION.cff
           grep -q 'family-names: "Suparongsuwan"' CITATION.cff
-          grep -q 'version: "1.2.0"' CITATION.cff
+          grep -q 'version: "1.3.0"' CITATION.cff
           grep -q 'license: "CC-BY-NC-ND-4.0"' CITATION.cff
           grep -q 'AI orchestration' CITATION.cff
           grep -q 'CC-BY-NC-ND-4.0' LICENSE.md
@@ -155,7 +155,7 @@ jobs:
           print('Verified DOI allowlist gate: PASS')
           PY
 
-      - name: Validate current verified archival release
+      - name: Validate candidate metadata and historical verified archive
         shell: bash
         run: |
           set -eu
@@ -165,8 +165,32 @@ jobs:
           metadata = json.loads((root / '.zenodo.json').read_text())
           state = json.loads((root / 'docs/evidence/PUBLICATION_V1_2_0.json').read_text())
           citation = (root / 'CITATION.cff').read_text()
-          assert metadata['version'] == state['version'] == '1.2.0'
-          assert re.search(r'^version: "1.2.0"$', citation, re.M)
+          assert metadata['version'] == '1.3.0'
+          assert state['version'] == '1.2.0'
+          assert re.search(r'^version: "1.3.0"
+          assert state['status'] == 'PUBLISHED_VERIFIED'
+          assert state['version_doi'] == '10.5281/zenodo.23796173'
+          assert state['github_release_published'] is True
+          assert state['zenodo_record_verified'] is True
+          assert not re.search(r'^doi:', citation, re.M), 'Candidate must not claim an unverified DOI'
+          assert 'ZENODO_PENDING' in (root / 'PUBLICATION_STATUS.md').read_text()
+          assert (root / 'docs/CMR_ARCHITECTURE_PROGRESS_20261209.md').is_file()
+          assert state['release_commit'] == '1880eb4519e0d1b7cf6b7b598d710d34779647c7'
+          assert state['archive_sha256'] == 'ded472103bba0dbf5518f7eaf869bdf5f7c1e10df611be427fc30916ddd4465b'
+          assert state['archive_file_count'] == 24
+          assert state['archive_matches_exact_github_commit'] is True
+          for name in ('README.md', 'PUBLICATION_STATUS.md'):
+              assert 'PUBLISHED_VERIFIED' in (root / name).read_text()
+          assert state['independent_public_e2e'] is False
+          assert state['private_attestation_publicly_replayable'] is False
+          print('Current release metadata and verified archival state: PASS')
+          PY_CHECK
+
+      - name: Publication guard PASS
+        shell: bash
+        run: |
+          echo "DSG Spacetime public publication guard: PASS"
+, citation, re.M)
           assert state['status'] == 'PUBLISHED_VERIFIED'
           assert state['version_doi'] == '10.5281/zenodo.23796173'
           assert state['github_release_published'] is True

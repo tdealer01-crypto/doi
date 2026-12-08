@@ -1,5 +1,9 @@
 # Publication Status
 
+## v1.3.0 archival documentation candidate — 9 December 2026
+
+**ZENODO_PENDING — not yet published or assigned a version DOI at preparation.** The [CMR architecture progress record](docs/CMR_ARCHITECTURE_PROGRESS_20261209.md) supplements the existing DSG Spacetime publication series. Exact-source R22.1 CI passed 46 tests; live recovery, activation and production E2E remain unverified. The GitHub release draft targets this documentation package. Historical v1.2.0 verification below remains valid only for its immutable archive. After release, verify the Zenodo record, version DOI and archived bytes before recording PUBLISHED_VERIFIED.
+
 ## Production website ship proof — 2 November 2026
 
 **Owner-observed website RELEASE PASS; external no-login current-serving Python replay PASS (2 Nov 2026, exit 0, exact source/digest plus all nine public URLs).** Exact pinned source SHA: `ccee11e6220af294da39353192622d99844de1b5`. Exact image digest: `sha256:e375163cc279ce39f03acfbf1f5220354f21ee99e56f5dc1fad9b918f99a6320`. [Private workflow run 41481778354](https://github.com/tdealer01-crypto/DSG-Private-Production-Runtime/actions/runs/41481778354) completed successfully on retry job `125413476223`; owner-authenticated AWS SSM/ECR readback matched. Public proof: [report](docs/DSG_ONE_WEBSITE_SHIP_PROOF_20261102.md) · [JSON](docs/evidence/DSG_ONE_WEBSITE_SHIP_20261102.json) · [independent Python public-site probe](docs/verify_dsg_one_website_ship.py).
