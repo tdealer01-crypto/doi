@@ -12,6 +12,8 @@ DSG Spacetime is a customer-hosted governed AI-agent system. It separates AI rea
 
 **Formal verification correction:** [public reference-model erratum](docs/FORMAL_VERIFICATION_ERRATUM_20261210.md). The January 2026 model was inconsistent; the replacement was locally checked with Z3. No runtime certification is implied.
 
+**Natural-language mathematical verification:** [capability and independent evaluation protocol](docs/NATURAL_LANGUAGE_FORMAL_VERIFICATION_20261210.md). Finite-encoding Z3 verification is source-inspected; semantic fidelity and the proposed 600-case benchmark remain unverified/not run.
+
 ## Historical v1.3.0 status and evidence update — 2 November 2026 (NOT A RELEASE)
 
 **Public documentation candidate:** [status TH/EN](docs/STATUS_V1_3_0_20261102.md) · [machine-readable JSON](docs/evidence/STATUS_V1_3_0_20261102.json) · [repeatable public check](docs/VERIFY_STATUS_V1_3_0.md).
