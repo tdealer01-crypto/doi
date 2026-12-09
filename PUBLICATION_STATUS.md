@@ -6,6 +6,8 @@
 
 **Formal proof correction:** [2026-12-10 erratum](docs/FORMAL_VERIFICATION_ERRATUM_20261210.md) documents the inconsistent historical January model and a locally solver-checked public reference model. Not a runtime certification.
 
+**Natural-language mathematical verification:** [evaluation supplement](docs/NATURAL_LANGUAGE_FORMAL_VERIFICATION_20261210.md) records source-inspected finite-encoding Z3 verification, reported component checks, the unverified semantic-fidelity boundary and the proposed 600-case benchmark (NOT RUN). Standalone evaluation only.
+
 ## Production website ship proof — 2 November 2026
 
 **Owner-observed website RELEASE PASS; external no-login current-serving Python replay PASS (2 Nov 2026, exit 0, exact source/digest plus all nine public URLs).** Exact pinned source SHA: `ccee11e6220af294da39353192622d99844de1b5`. Exact image digest: `sha256:e375163cc279ce39f03acfbf1f5220354f21ee99e56f5dc1fad9b918f99a6320`. [Private workflow run 41481778354](https://github.com/tdealer01-crypto/DSG-Private-Production-Runtime/actions/runs/41481778354) completed successfully on retry job `125413476223`; owner-authenticated AWS SSM/ECR readback matched. Public proof: [report](docs/DSG_ONE_WEBSITE_SHIP_PROOF_20261102.md) · [JSON](docs/evidence/DSG_ONE_WEBSITE_SHIP_20261102.json) · [independent Python public-site probe](docs/verify_dsg_one_website_ship.py).
