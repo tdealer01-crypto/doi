@@ -1,20 +1,22 @@
 # Publication Status
 
-## v1.3.0 archival documentation candidate — 9 December 2026
+## v1.3.0 archival documentation — provider publication confirmed 10 December 2026
 
-**ZENODO_PENDING — not yet published or assigned a version DOI at preparation.** The [CMR architecture progress record](docs/CMR_ARCHITECTURE_PROGRESS_20261209.md) supplements the existing DSG Spacetime publication series. Exact-source R22.1 CI passed 46 tests; live recovery, activation and production E2E remain unverified. The GitHub release draft targets this documentation package. Historical v1.2.0 verification below remains valid only for its immutable archive. After release, verify the Zenodo record, version DOI and archived bytes before recording PUBLISHED_VERIFIED.
+**PUBLISHED_METADATA_VERIFIED — archive-byte and exact Git tree verification pending.** [Zenodo API record 24988682](https://zenodo.org/api/records/24988682) reports `published`, version 1.3.0, publication date 2026-12-08 (UTC; 2026-12-09 ICT), DOI [10.5281/zenodo.24988682](https://doi.org/10.5281/zenodo.24988682), concept DOI 10.5281/zenodo.22172532, CC BY-NC-ND 4.0, archive size 150090 bytes and provider MD5 `28eb354a2d982b49b89d6a7fbc62dd9a`. The archive bytes were not independently downloaded in this review. The [CMR architecture progress record](docs/CMR_ARCHITECTURE_PROGRESS_20261209.md) reports 46 exact-source R22.1 CI tests; live recovery, activation and production E2E remain unverified. CMR is separate research; it is not automatically included in a standalone technology sale. Historical v1.2.0 byte verification below remains valid only for its immutable archive.
+
+**Formal proof correction:** [2026-12-10 erratum](docs/FORMAL_VERIFICATION_ERRATUM_20261210.md) documents the inconsistent historical January model and a locally solver-checked public reference model. Not a runtime certification.
 
 ## Production website ship proof — 2 November 2026
 
 **Owner-observed website RELEASE PASS; external no-login current-serving Python replay PASS (2 Nov 2026, exit 0, exact source/digest plus all nine public URLs).** Exact pinned source SHA: `ccee11e6220af294da39353192622d99844de1b5`. Exact image digest: `sha256:e375163cc279ce39f03acfbf1f5220354f21ee99e56f5dc1fad9b918f99a6320`. [Private workflow run 41481778354](https://github.com/tdealer01-crypto/DSG-Private-Production-Runtime/actions/runs/41481778354) completed successfully on retry job `125413476223`; owner-authenticated AWS SSM/ECR readback matched. Public proof: [report](docs/DSG_ONE_WEBSITE_SHIP_PROOF_20261102.md) · [JSON](docs/evidence/DSG_ONE_WEBSITE_SHIP_20261102.json) · [independent Python public-site probe](docs/verify_dsg_one_website_ship.py).
 
-**Not a v1.3.0 release:** private OIDC/CI attestation cannot be replayed anonymously, Workroom Claim→Checkpoint→Resume is NOT VERIFIED, and no v1.3.0 DOI has been issued here. The immutable historical v1.2.0 publication remains unchanged.
+**Not a v1.3.0 release:** private OIDC/CI attestation cannot be replayed anonymously, Workroom Claim→Checkpoint→Resume is NOT VERIFIED, and at that historical date no v1.3.0 DOI had been issued. The immutable historical v1.2.0 publication remains unchanged.
 
 ## v1.3.0 documentation candidate — 2 November 2026
 
-**v1.3.0 VERSION RELEASE NOT PUBLISHED.** This public status update is documented in [status](docs/STATUS_V1_3_0_20261102.md), [JSON](docs/evidence/STATUS_V1_3_0_20261102.json), and [reproduction instructions](docs/VERIFY_STATUS_V1_3_0.md). It is not a new version DOI or independent runtime E2E proof. The independently replayable historical **v1.2.0** archive below is unchanged.
+**Historical state on 2 November 2026: v1.3.0 VERSION RELEASE NOT PUBLISHED.** This public status update is documented in [status](docs/STATUS_V1_3_0_20261102.md), [JSON](docs/evidence/STATUS_V1_3_0_20261102.json), and [reproduction instructions](docs/VERIFY_STATUS_V1_3_0.md). It is not a new version DOI or independent runtime E2E proof. The independently replayable historical **v1.2.0** archive below is unchanged.
 
-Current package: **DSG Spacetime v1.2.0 — Production Evidence and Reproduction Protocol**.
+Historical byte-verified package: **DSG Spacetime v1.2.0 — Production Evidence and Reproduction Protocol**.
 
 Status: **PUBLISHED_VERIFIED — GitHub release and Zenodo archive checked against the exact release commit**.
 
