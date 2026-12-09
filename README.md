@@ -6,11 +6,19 @@ This repository is the public citation and archival surface for **DSG Spacetime*
 
 DSG Spacetime is a customer-hosted governed AI-agent system. It separates AI reasoning and workflow composition from execution authority, so agents can operate with high autonomy while exact actions remain bounded by explicit capabilities, approvals, policy and verifiable evidence.
 
-## v1.3.0 status and evidence update — 2 November 2026 (NOT A RELEASE)
+## v1.3.0 publication update — 10 December 2026
+
+**PUBLISHED_METADATA_VERIFIED:** [Zenodo version DOI 10.5281/zenodo.24988682](https://doi.org/10.5281/zenodo.24988682), published 2026-12-08 UTC. Archive bytes and exact Git tree match are pending fresh verification; see [publication status](PUBLICATION_STATUS.md). The CMR research record is separate from the proprietary production implementation and is not automatically included in a standalone technology sale.
+
+**Formal verification correction:** [public reference-model erratum](docs/FORMAL_VERIFICATION_ERRATUM_20261210.md). The January 2026 model was inconsistent; the replacement was locally checked with Z3. No runtime certification is implied.
+
+**Natural-language mathematical verification:** [capability and independent evaluation protocol](docs/NATURAL_LANGUAGE_FORMAL_VERIFICATION_20261210.md). Finite-encoding Z3 verification is source-inspected; semantic fidelity and the proposed 600-case benchmark remain unverified/not run.
+
+## Historical v1.3.0 status and evidence update — 2 November 2026 (NOT A RELEASE)
 
 **Public documentation candidate:** [status TH/EN](docs/STATUS_V1_3_0_20261102.md) · [machine-readable JSON](docs/evidence/STATUS_V1_3_0_20261102.json) · [repeatable public check](docs/VERIFY_STATUS_V1_3_0.md).
 
-This is a dated, sanitized status report, **not** a published v1.3.0 GitHub Release, Zenodo DOI, independent Production E2E proof or certification. **v1.2.0 remains the latest verified immutable archive.** Full Workroom completion and live user-facing browser/Native acceptance remain **NOT VERIFIED**.
+This dated status report was not itself a release, DOI, independent Production E2E proof or certification. **v1.2.0 remains the latest byte-verified immutable archive in this register.** Full Workroom completion and live user-facing browser/Native acceptance remain **NOT VERIFIED**.
 
 ## Verified website ship — 2 November 2026 (separate from the v1.3.0 release)
 
@@ -18,7 +26,7 @@ DSG ONE's existing production website ship workflow completed **SUCCESS** after 
 
 **[Read the sanitized website proof (TH/EN)](docs/DSG_ONE_WEBSITE_SHIP_PROOF_20261102.md)** · **[Machine-readable manifest](docs/evidence/DSG_ONE_WEBSITE_SHIP_20261102.json)** · **[No-login Python 3 live-serving verifier](docs/verify_dsg_one_website_ship.py)**
 
-The website release does **not** imply whole-system Workroom/Agent E2E passed, and v1.3.0 is still **NOT PUBLISHED**.
+The website release does **not** imply whole-system Workroom/Agent E2E passed, and did not publish v1.3.0 at that time.
 
 **Independent public current-serving replay:** **PASS** on 2 November 2026: the published Python verifier was downloaded from a pinned public commit and run in a third-party environment without DSG credentials, confirming the exact website SHA/digest and all nine public documentation routes. The original private release log and whole-system E2E are **not** independently replayed. [Evidence and exact command](docs/DSG_ONE_WEBSITE_SHIP_PROOF_20261102.md).
 
@@ -87,7 +95,7 @@ Individual capabilities — browser operation, source control, cloud, database, 
 
 ## Public release version
 
-The published public archival package is **DSG Spacetime 1.2.0 — Production Evidence and Reproduction Protocol** (2026-10-30).
+The historical byte-verified public archival package is **DSG Spacetime 1.2.0 — Production Evidence and Reproduction Protocol** (2026-10-30).
 
 **Archival state: PUBLISHED_VERIFIED.** Zenodo record [23796173](https://zenodo.org/records/23796173) confirms version 1.2.0; the downloaded archive checksum and all 24 file blobs match the exact release commit. See [publication state](PUBLICATION_STATUS.md) and [release notes](docs/RELEASE_V1_2_0.md).
 
@@ -95,15 +103,16 @@ Versioning identifies sanitized publication/citation packages. It does not publi
 
 ## CMR architecture research notes
 
-**v1.3.0 archival candidate — ZENODO_PENDING.** Publication metadata now describes the December 9 research update. No new version DOI is asserted until registrar and archive verification. The v1.2.0 DOI below remains an exact historical archive citation.
+**v1.3.0 — PUBLISHED_METADATA_VERIFIED.** The provider DOI is confirmed; independent archive-byte verification is pending. The v1.2.0 DOI below remains an exact historical archive citation.
 
 - [Architecture baseline — 7 December 2026](docs/CMR_GPU_IMAGE_DYNAMIC_INFRASTRUCTURE_20261207.md)
-- [Architecture progress — 9 December 2026 (R22.1)](docs/CMR_ARCHITECTURE_PROGRESS_20261209.md): goal-first materialization, tool lifecycle, continuous logical memory, reviewed incremental upgrades, and dated CI evidence. This is a public-safe research note, not a new DOI or production release.
+- [Architecture progress — 9 December 2026 (R22.1)](docs/CMR_ARCHITECTURE_PROGRESS_20261209.md): goal-first materialization, tool lifecycle, continuous logical memory, reviewed incremental upgrades, and dated CI evidence. This is a public-safe research note, not a production release.
 
 ## DOI
 
 **Historical status: VERIFIED — Zenodo publication for v1.1.0 completed.**
 
+- Version 1.3.0 DOI (provider metadata verified): **[10.5281/zenodo.24988682](https://doi.org/10.5281/zenodo.24988682)**.
 - Version 1.2.0 DOI: **[10.5281/zenodo.23796173](https://doi.org/10.5281/zenodo.23796173)**.
 - Version 1.1.0 DOI: **10.5281/zenodo.22755320**.
 - Previous v1.0.0 DOI: **10.5281/zenodo.22172533**.
@@ -150,5 +159,7 @@ This license applies only to material contained in this public repository. It do
 No production source is intentionally included.
 
 ## Current publication state
+
+**v1.3.0: PUBLISHED_METADATA_VERIFIED — DOI `10.5281/zenodo.24988682`; archive-byte verification pending.**
 
 **v1.2.0: PUBLISHED_VERIFIED — DOI `10.5281/zenodo.23796173`**. The earlier v1.1.0 and v1.0.0 releases remain verified and archived.
