@@ -16,7 +16,7 @@ These entries are **not** DSG Spacetime releases unless explicitly stated. They 
 - Status shown: **Open**
 - License shown in the supplied listing: **Creative Commons Attribution 4.0 International**
 
-Status here: **OWNER-SUPPLIED — recorded as prior publication; not treated as a DSG Spacetime release.**
+Status here: **PROVIDER_RECORD_OBSERVED — Zenodo record 18212854 was directly read on 2026-12-10; not a DSG Spacetime release.** License is stated in the record description; archive bytes were not verified.
 
 ### Formal Verification of Deterministic Safety Gate (DSG)
 
@@ -27,9 +27,9 @@ Status here: **OWNER-SUPPLIED — recorded as prior publication; not treated as 
 - Status shown: **Open**
 - Keywords shown include formal verification, deterministic control, SMT, Z3 theorem prover, safety invariants, control-plane architecture, runtime enforcement, high-assurance systems, AI governance, and constant-time algorithms.
 
-The supplied listing did **not** explicitly show a DOI string for this record, so no DOI is inferred here.
+[Zenodo API metadata](https://zenodo.org/api/records/18225586) directly confirms DOI **10.5281/zenodo.18225586**, concept DOI 10.5281/zenodo.18225585, publication date 2026-01-12 and Apache-2.0 license.
 
-Status here: **OWNER-SUPPLIED — record observed; DOI pending direct verification.**
+Status: **PROVIDER_METADATA_VERIFIED; HISTORICAL FORMAL MODEL INCONSISTENT**. See [formal verification erratum](FORMAL_VERIFICATION_ERRATUM_20261210.md) for the defect and locally checked replacement reference model. This is historical research, not a certification of an engine.
 
 ### Universal Deterministic Gate (UDG) v159: Formally Verified Ethical AI Governance
 
@@ -50,6 +50,7 @@ Status here: **OWNER-SUPPLIED — DOI relationship AMBIGUOUS; direct Zenodo veri
 For clarity, the verified DSG Spacetime archival identifiers remain:
 
 - DSG Spacetime v1.0.0 DOI: **10.5281/zenodo.22172533**
+- DSG Spacetime v1.3.0 DOI (provider metadata confirmed, byte check pending): **10.5281/zenodo.24988682**
 - DSG Spacetime concept DOI: **10.5281/zenodo.22172532**
 
 The related/prior publications above do not change the identity, versioning, license boundary, or DOI status of DSG Spacetime v1.0.0.
